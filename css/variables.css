@@ -2,38 +2,72 @@
   --color-bg-primary:     #FAFAF7;
   --color-bg-section:     #EEF4FB;
   --color-bg-card:        #FFFFFF;
+  --color-bg-warning:     #FFF8E7;
+  --color-bg-danger:      #FFF0F0;
+  --color-bg-tip:         #F0F7FF;
 
-  --color-accent:         #1A5FAD;
+  --color-accent:         #0099FF;
   --color-accent-hover:   #134A8A;
   --color-accent-light:   #D6E8FA;
+
+  --color-warning:        #F5A623;
+  --color-warning-dark:   #C47F00;
+  --color-danger:         #D94F4F;
+  --color-danger-dark:    #B03030;
+  --color-success:        #2E8B57;
 
   --color-text-primary:   #1C2B3A;
   --color-text-body:      #3A4A5C;
   --color-text-muted:     #6B7A8D;
   --color-text-inverse:   #FFFFFF;
 
+  --color-border:         #6B7A8D;
+  --color-border-light:   #E2EDF7;
+
   --font-heading:  "Roboto", sans-serif;
   --font-body:     "Roboto", sans-serif;
 
-  --fs-xs:    clamp(1.4rem, 1.4vw, 1.6rem);
-  --fs-sm:    clamp(1.6rem, 1.6vw, 1.8rem);
-  --fs-base:  clamp(1.8rem, 1.8vw, 2.0rem);
-  --fs-md:    clamp(2.0rem, 2.0vw, 2.2rem);
-  --fs-lg:    clamp(2.2rem, 2.4vw, 2.6rem);
-  --fs-xl:    clamp(2.6rem, 3.0vw, 3.2rem);
-  --fs-2xl:   clamp(3.2rem, 3.8vw, 4.2rem);
-  --fs-3xl:   clamp(3.8rem, 5vw,   5.4rem);
+  --radius-sm:   6px;
+  --radius-md:   12px;
+  --radius-lg:   20px;
+  --radius-xl:   32px;
+  --radius-pill: 9999px;
 
-  --lh-tight:    1.3;
-  --lh-heading:  1.4;
-  --lh-body:     1.8;
-  --lh-relaxed:  2.0;
-
-  --fw-regular:  400;
-  --fw-medium:   500;
+  --fw-regular: 400;
+  --fw-medium:  500;
   --fw-semibold: 600;
-  --fw-bold:     700;
+  --fw-bold:    700;
 
-  --container-max:      1280px;
-  --container-padding:  2.4rem;
+  --space-1:   0.8rem;
+  --space-2:   1.6rem;
+  --space-3:   2.4rem;
+  --space-4:   3.2rem;
+  --space-5:   4.0rem;
+  --space-6:   4.8rem;
+  --space-8:   6.4rem;
+  --space-10:  8.0rem;
+  --space-12:  9.6rem;
+
+  --fs-xs: clamp(1.4rem, 1.5vw, 1.6rem);
+  --fs-sm: clamp(1.6rem, 1.7vw, 1.8rem);
+  --fs-base: clamp(1.8rem, 1.9vw, 2.0rem);
+  --fs-md: clamp(2.0rem, 2.1vw, 2.2rem);
+  --fs-lg: clamp(2.2rem, 2.4vw, 2.6rem);
+  --fs-xl: clamp(2.6rem, 3.0vw, 3.2rem);
+  --fs-2xl: clamp(3.2rem, 3.8vw, 4.2rem);
+
+  --lh-tight:   1.2;
+  --lh-heading: 1.4;
+  --lh-ui:      1.5;
+  --lh-body:    1.8;
+  --lh-relaxed: 2.0;
+
+  --shadow-slider-btns: 0px 2px 10px rgba(0, 0, 0, 0.5);
+  --shadow-sm:          0 1px 4px rgba(26, 95, 173, 0.08);
+  --shadow-md:          0 4px 16px rgba(26, 95, 173, 0.12);
+  --shadow-lg:          0 8px 32px rgba(26, 95, 173, 0.16);
+  --shadow-xl:          0 16px 48px rgba(26, 95, 173, 0.20);
+
+  --container-max:      1320px;
+  --container-padding:  1.2rem;
 }

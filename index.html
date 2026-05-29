@@ -4,35 +4,551 @@
   <meta charset="UTF-8">
   <meta
     name="viewport"
-    content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0"
-  >
-  <meta
-    http-equiv="X-UA-Compatible"
-    content="ie=edge"
-  >
+    content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
   <title>Amoxil (Amoxicillin 250/500/1000mg) - Dosage, Side Effects, Price</title>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/main.css">
   <link
     rel="stylesheet"
-    href="css/variables.css"
-  >
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
   <link
     rel="stylesheet"
-    href="css/reset.css"
-  >
-  <link
-    rel="stylesheet"
-    href="css/base.css"
-  >
+    href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+  />
 </head>
 <body>
+  <div class="topbar">
+    <div class="container">
+      <div class="topbar__inner">
+        <div class="topbar__logo">
+          <a href="/" class="topbar__logo-link">
+            <img
+              src="images/logo.svg"
+              alt="911mg"
+              width="120"
+              height="48" />
+          </a>
+        </div>
+        <span class="topbar__text">
+          Welcome to 911mg. We are here to make your life easier!
+        </span>
+        <div class="topbar__contact">
+          <a
+            class="topbar__phone"
+            href="tel:14035550199"
+            aria-label="Call us: 1-403-555-0199"
+          >
+            <i class="fa-solid fa-phone topbar__phone-icon"></i>
+            <span class="topbar__phone-number">1-403-555-0199</span>
+          </a>
+          <a
+            class="topbar__email"
+            href="mailto:support@911mg.org"
+            aria-label="Email us: support@911mg.org"
+          >
+            <i class="fa-solid fa-envelope topbar__email-icon"></i>
+            <span class="topbar__email-address">support@911mg.org</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
   <header class="header">
-    <div class="container"></div>
+    <div class="container">
+      <div class="header__inner">
+        <button
+          class="header__burger"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="main-nav"
+          data-js-open-menu
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
+        <nav
+          class="header__nav"
+          id="main-nav"
+          aria-label="Main navigation"
+          data-js-header-menu
+        >
+          <div class="header__nav-mobile">
+            <img src="images/logo.svg" alt="911mg" width="120" height="48" />
+            <button
+              class="header__nav-close--btn"
+              data-js-close-menu
+            >
+              <i class="fa-solid fa-xmark"></i>
+            </button>
+          </div>
+          <ul class="nav__list" role="list">
+            <li><a href="/" class="nav__link">Home</a></li>
+            <li><a href="#" class="nav__link">About Us</a></li>
+            <li><a href="#" class="nav__link">Coupons</a></li>
+            <li><a href="#" class="nav__link">All Products</a></li>
+          </ul>
+        </nav>
+        <div class="header__actions">
+          <form
+            class="header__search-form"
+            role="search"
+            method="get"
+            action="https://www.911mg.org/"
+            aria-label="Search products"
+          >
+            <label class="sr-only" for="header-search-field">Search for:</label>
+            <input type="hidden" name="post_type" value="product" />
+            <div class="header__search-wrapper">
+              <input
+                class="header__search-input"
+                type="search"
+                id="header-search-field"
+                name="s"
+                placeholder="Search products…"
+                autocomplete="off"
+              />
+              <button
+                class="header__search-btn"
+                type="submit"
+                aria-label="Submit search"
+              >
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </button>
+            </div>
+          </form>
+          <div class="header__actions-btns">
+            <i class="fa-solid fa-basket-shopping"></i>
+            <i class="fa-solid fa-user"></i>
+          </div>
+        </div>
+      </div>
+    </div>
   </header>
   <main class="main">
-    <div class="container"></div>
+    <div class="main__banner">
+      <img src="images/main-banner-img.png" alt="Amoxil" />
+      <h1 class="main__banner-title">Amoxil</h1>
+    </div>
+    <div class="container">
+      <div class="main__content">
+        <div class="sidebar">
+          <details class="sidebar__menu" open>
+            <summary class="sidebar__menu-heading">
+              Product categories
+              <i class="fa-solid fa-chevron-down sidebar__menu-arrow"></i>
+            </summary>
+            <ul class="sidebar__menu-items" role="list">
+              <li class="sidebar__menu-item">
+                <a href="#" class="sidebar__link">Alcoholism</a>
+              </li>
+              <li class="sidebar__menu-item">
+                <a href="#" class="sidebar__link">Anti-Inflammatories</a>
+              </li>
+              <li class="sidebar__menu-item">
+                <a href="#" class="sidebar__link">AntiAllergics</a>
+              </li>
+              <li class="sidebar__menu-item">
+                <a href="#" class="sidebar__link">Antibiotics</a>
+              </li>
+              <li class="sidebar__menu-item">
+                <a href="#" class="sidebar__link">AntiFungals</a>
+              </li>
+              <li class="sidebar__menu-item">
+                <a href="#" class="sidebar__link">AntiVirals</a>
+              </li>
+              <li class="sidebar__menu-item">
+                <a href="#" class="sidebar__link">Asthma</a>
+              </li>
+              <li class="sidebar__menu-item">
+                <a href="#" class="sidebar__link">Birth Control</a>
+              </li>
+              <li class="sidebar__menu-item">
+                <a href="#" class="sidebar__link">Blood Pressure</a>
+              </li>
+              <li class="sidebar__menu-item">
+                <a href="#" class="sidebar__link">Diabetes</a>
+              </li>
+              <li class="sidebar__menu-item">
+                <a href="#" class="sidebar__link">Erectile Dysfunction</a>
+              </li>
+              <li class="sidebar__menu-item">
+                <a href="#" class="sidebar__link">Hair Loss</a>
+              </li>
+              <li class="sidebar__menu-item">
+                <a href="#" class="sidebar__link">Heart Disease</a>
+              </li>
+              <li class="sidebar__menu-item">
+                <a href="#" class="sidebar__link">Quit Smoking</a>
+              </li>
+              <li class="sidebar__menu-item">
+                <a href="#" class="sidebar__link">Sleep Aid</a>
+              </li>
+              <li class="sidebar__menu-item">
+                <a href="#" class="sidebar__link">Weight Loss</a>
+              </li>
+              <li class="sidebar__menu-item">
+                <a href="#" class="sidebar__link">Woman's Health</a>
+              </li>
+            </ul>
+          </details>
+        </div>
+        <div class="product">
+          <nav class="breadcrumbs" aria-label="Breadcrumb">
+            <ul class="breadcrumbs__list" role="list">
+              <li class="breadcrumbs__item">
+                <a href="/" class="breadcrumbs__link">Home</a>
+              </li>
+              <span class="breadcrumbs__separator">/</span>
+              <li class="breadcrumbs__item">
+                <a href="/antibiotics/" class="breadcrumbs__link">Antibiotics</a>
+              </li>
+              <span class="breadcrumbs__separator">/</span>
+              <li class="breadcrumbs__item" aria-current="page">
+                <span class="breadcrumbs__current">Amoxil</span>
+              </li>
+            </ul>
+          </nav>
+          <div class="product__info">
+            <div class="product__gallery">
+              <div class="swiper product__slider">
+                <div class="swiper-wrapper">
+                  <div class="swiper-slide">
+                    <img src="images/amoxil-img-1.png" alt="Amoxil" />
+                  </div>
+                  <div class="swiper-slide">
+                    <img src="images/amoxil-img-2.png" alt="Amoxil" />
+                  </div>
+                  <div class="swiper-slide">
+                    <img src="images/amoxil-img-3.png" alt="Amoxil" />
+                  </div>
+                  <div class="swiper-slide">
+                    <img src="images/amoxil-img-4.png" alt="Amoxil" />
+                  </div>
+                </div>
+
+                <div class="product__slider-button--prev">
+                  <i class="fa-solid fa-chevron-left"></i>
+                </div>
+                <div class="product__slider-button--next">
+                  <i class="fa-solid fa-chevron-right"></i>
+                </div>
+
+                <div class="swiper-scrollbar"></div>
+              </div>
+            </div>
+            <div class="product__customizer">
+              <h1 class="product_title">Amoxil</h1>
+
+              <p class="product__price">
+                <data
+                  class="product__price-current"
+                  value="78.00"
+                  data-js-product-price-current
+                >$78.00</data>
+                <data
+                  class="product__price-old"
+                  value="120.00"
+                  data-js-product-price-old
+                >$120.00</data>
+                <span
+                  class="product__price-badge"
+                  data-js-product-price-badge
+                >-35%</span>
+              </p>
+
+              <div class="dosage-selector">
+                <p class="dosage-selector__label">Dosage:</p>
+                <div class="dosage-selector__options">
+                  <label class="dosage-selector__option">
+                    <input
+                      class="dosage-selector__radio"
+                      type="radio"
+                      name="dosage"
+                      value="250mg"
+                      data-js-dosage
+                    />
+                    <span class="dosage-selector__btn">250mg</span>
+                  </label>
+
+                  <label class="dosage-selector__option">
+                    <input
+                      class="dosage-selector__radio"
+                      type="radio"
+                      name="dosage"
+                      value="500mg"
+                      data-js-dosage
+                    />
+                    <span class="dosage-selector__btn">500mg</span>
+                  </label>
+                </div>
+              </div>
+              <div class="package-selector">
+                <p class="package-selector__label">Package:</p>
+                <div class="package-selector__options">
+                  <label class="package-selector__option">
+                    <input
+                      class="package-selector__radio"
+                      type="radio"
+                      name="package"
+                      value="10pills"
+                      data-js-package
+                    />
+                    <span class="package-selector__btn">10 pills</span>
+                  </label>
+                  <label class="package-selector__option">
+                    <input
+                      class="package-selector__radio"
+                      type="radio"
+                      name="package"
+                      value="20pills"
+                      data-js-package
+                    />
+                    <span class="package-selector__btn">20 pills</span>
+                  </label>
+                  <label class="package-selector__option">
+                    <input
+                      class="package-selector__radio"
+                      type="radio"
+                      name="package"
+                      value="30pills"
+                      data-js-package
+                    />
+                    <span class="package-selector__btn">30 pills</span>
+                  </label>
+                  <label class="package-selector__option">
+                    <input
+                      class="package-selector__radio"
+                      type="radio"
+                      name="package"
+                      value="60pills"
+                      data-js-package
+                    />
+                    <span class="package-selector__btn">60 pills</span>
+                  </label>
+                  <label class="package-selector__option">
+                    <input
+                      class="package-selector__radio"
+                      type="radio"
+                      name="package"
+                      value="90pills"
+                      data-js-package
+                    />
+                    <span class="package-selector__btn">90 pills</span>
+                  </label>
+                  <label class="package-selector__option">
+                    <input
+                      class="package-selector__radio"
+                      type="radio"
+                      name="package"
+                      value="120pills"
+                      data-js-package
+                    />
+                    <span class="package-selector__btn">120 pills</span>
+                  </label>
+                  <label class="package-selector__option">
+                    <input
+                      class="package-selector__radio"
+                      type="radio"
+                      name="package"
+                      value="180pills"
+                      data-js-package
+                    />
+                    <span class="package-selector__btn">180 pills</span>
+                  </label>
+                  <label class="package-selector__option">
+                    <input
+                      class="package-selector__radio"
+                      type="radio"
+                      name="package"
+                      value="270pills"
+                      data-js-package
+                    />
+                    <span class="package-selector__btn">270 pills</span>
+                  </label>
+                  <label class="package-selector__option">
+                    <input
+                      class="package-selector__radio"
+                      type="radio"
+                      name="package"
+                      value="360pills"
+                      data-js-package
+                    />
+                    <span class="package-selector__btn">360 pills</span>
+                  </label>
+                </div>
+              </div>
+              <div class="quantity-selector">
+                <p class="quantity-selector__label">Quantity:</p>
+                <div class="product__quantity">
+                  <button
+                    class="product__quantity-minus"
+                    data-js-quantity-btn-minus
+                  >-</button>
+                  <input
+                    type="number"
+                    class="product__quantity-input"
+                    value="1"
+                    data-js-quantity-input
+                  >
+                  <button
+                    class="product__quantity-plus"
+                    data-js-quantity-btn-plus
+                  >+</button>
+                </div>
+              </div>
+              <button
+                class="product__atc-btn"
+                data-js-product-atc-btn
+              >
+                Add to cart
+              </button>
+
+              <dl class="product-meta">
+                <div class="product-meta__item">
+                  <dt class="product-meta__label">SKU</dt>
+                  <dd class="product-meta__value">10413</dd>
+                </div>
+                <div class="product-meta__item">
+                  <dt class="product-meta__label">Category</dt>
+                  <dd class="product-meta__value">
+                    <a href="/antibiotics/">Antibiotics</a>
+                  </dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+          <div class="product__description">
+            <h2 class="product__description-title">What is Amoxicillin 500mg?</h2>
+            <p class="product__description-text">
+              Amoxil 500 (Amoxicillin generic brand) is a broad-spectrum antibiotic
+              that is characterized by an antibacterial effect extending to gram-negative
+              and gram-positive pathological microorganisms. The medication is intended
+              for use in the treatment of infectious diseases of various localization.
+              Amoxicillin has a fairly low toxicity, but it is characterized by a good
+              therapeutic effect. This provides an opportunity to use a pharmacological
+              agent in pediatric practice with the least negative consequences
+              for a developing child’s body.
+            </p>
+
+            <h2 class="product__description-title">Amoxil Active Substance</h2>
+            <p class="product__description-text">
+              The active substance of Amoxil 500mg is amoxicillin trihydrate.
+              It belongs to the category of aminopenicillins and is characterized by
+              a wide range of effects. The action of Amoxil 1000mg technically stops
+              the synthesis of bacterial cell walls. It prevents the cross-linking of
+              linear polymer chains of peptidoglycan, thereby depriving the bacteria
+              of the main element involved in the synthesis of cell walls.
+              Important: Amoxicillin is not efficient against fungi, mycoplasmas,
+              amoeba, mycobacteria, rickettsia, plasmodia, and viruses.
+              Amoxicillin has gained its reputation as one of the safest and most
+              effective antibiotics available for bacterial infections. It is
+              frequently prescribed for its ability to address a broad range of
+              illnesses without causing unnecessary strain on the body.
+              For those wondering what is Amoxicillin used for, it is commonly given
+              to treat conditions like ear infections, sinus infections, and some
+              types of pneumonia. The drug is particularly valued for its ability
+              to work effectively in cases where mild to moderate infections are present.
+            </p>
+
+            <h2 class="product__description-title">Amoxil Mechanism Of Action</h2>
+            <p class="product__description-text">
+              To answer what does Amoxicillin do, this antibiotic targets harmful bacteria
+              by disrupting their ability to build protective cell walls. As a result,
+              bacteria lose their strength and are eliminated by the body’s immune system.
+            </p>
+            <p>
+              Patients often ask, what is Amoxicillin 500mg used for? The 500mg dosage is
+              typically recommended for infections that are more severe or widespread,
+              such as infections in the lungs or urinary tract. This higher dosage ensures
+              that the drug reaches the bacteria in sufficient amounts to stop their growth.
+            </p>
+            <p>If you are still wondering, Amoxicillin what is it used for, think of it as
+              a reliable solution for bacterial infections ranging from simple sore throats
+              to more complex digestive issues. However, it is essential to understand that
+              what Amoxicillin used for does not include viral illnesses like colds or flu,
+              as it is ineffective against viruses.
+            </p>
+            <p>
+              Amoxicillin remains a trusted choice for many doctors because of its reliability,
+              minimal side effects, and ability to tackle various bacterial infections effectively.
+              Always consult a healthcare professional to determine the correct dosage
+              and ensure the medication suits your condition.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
   </main>
   <footer class="footer">
-    <div class="container"></div>
+    <div class="container">
+      <div class="footer__top">
+
+        <div class="footer__col">
+          <h3 class="footer__col-title">Search</h3>
+          <form
+            class="footer__search-form"
+            role="search"
+            method="get"
+            action="https://www.911mg.org/"
+            aria-label="Search products"
+          >
+            <label class="sr-only" for="footer-search-field">Search for:</label>
+            <input
+              class="footer__search-input"
+              type="search"
+              id="footer-search-field"
+              name="s"
+              placeholder="Search products…"
+              autocomplete="off"
+            />
+            <input type="hidden" name="post_type" value="product" />
+            <button class="footer__search-btn btn btn--primary" type="submit">
+              Search
+            </button>
+          </form>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__col-title">Categories</h3>
+          <ul class="footer__links" role="list">
+            <li><a href="#">Ask a doctor</a></li>
+            <li><a href="#">Category</a></li>
+            <li><a href="#">Emotional and mental health</a></li>
+            <li><a href="#">Erectile function</a></li>
+            <li><a href="#">Healthy Weight</a></li>
+            <li><a href="#">Men's diseases</a></li>
+            <li><a href="#">Menopause</a></li>
+            <li><a href="#">Questions and Answers</a></li>
+            <li><a href="#">Sexual Health</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__col-title">Pages</h3>
+          <ul class="footer__links" role="list">
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">All Products</a></li>
+            <li><a href="#">Checkout</a></li>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">Our Doctors</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Shipping Policy</a></li>
+            <li><a href="#">Terms and Conditions</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p class="footer__copy">
+        By Oleksandr Baziuk
+      </p>
+    </div>
   </footer>
+  <script src="js/main.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+  <script src="js/swiper-init.js"></script>
 </body>
 </html>
